@@ -1,8 +1,8 @@
-let width = 3;
+int width = 3;
 
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
-    size(100, 400);
+    size(400, 400);
     background(255,255,255,100);
 }
 

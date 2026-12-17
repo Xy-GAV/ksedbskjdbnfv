@@ -1,5 +1,7 @@
-let canvas = Processing.getInstanceById('myCanvas');
+// const canvas = document.getElementById("myCanvas");
+export const canvas = "document.getElementById('myCanvas')";
 
-if (canvas != null) {
-console.log(canvas.width);
-}
+
+addEventListener("resize", (event) => {
+    console.log("winduh changed");
+})
