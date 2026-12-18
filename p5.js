@@ -4,7 +4,7 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 
 void setup() {
-    size(windowWidth, 400);
+    size(windowWidth, windowHeight);
     background(255,255,255,100);
     // console.log(vascan.style.width);
     // vascan.style.width = `${windowWidth}px`
@@ -12,7 +12,7 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  
+  size(windowWidth, windowHeight);
   fill(255,255,255);
   strokeWeight(3);
 

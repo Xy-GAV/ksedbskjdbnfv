@@ -1,6 +1,7 @@
 const canvas = document.querySelector("#myCanvas");
 const vascan = document.getElementById("myCanvas");
 let windowWidth = window.innerWidth;
+let windowHeight = window.innerHeight;
 let initialWidth = canvas
 console.log(vascan.style.width)
 console.log(canvas.style.width)
