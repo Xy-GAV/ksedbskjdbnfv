@@ -1,21 +1,14 @@
-let width = 400;
-let windowWidth = window.innerHeight;
-import {canvas} from './script.js';
-console.log(canvas)
+
 
 
 //🟢Setup Procedure - Runs Once to Set The Canvas
+
 void setup() {
-    
-    size(width, 400);
+    size(windowWidth, 400);
     background(255,255,255,100);
     // console.log(vascan.style.width);
     // vascan.style.width = `${windowWidth}px`
-}
-
-function windowResized() {
-  console.log("HELP ME")
-  resizeCanvas(windowWidth, windowHeight);} 
+} 
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
@@ -65,3 +58,5 @@ void keyPressed(){
   }
 }
 
+let width = 400;
+console.log(windowWidth)

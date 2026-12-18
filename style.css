@@ -7,6 +7,7 @@ body {
 #myCanvas {
   border-radius: 30px;
   border: 15px double rgb(201, 219, 233);
-  width: 400px;
+  width: clamp(10rem,50vw,50rem);
   height: 400px;
 }
+
